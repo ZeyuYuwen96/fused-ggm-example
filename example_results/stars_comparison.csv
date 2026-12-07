@@ -1,0 +1,4 @@
+"lambda_factor","gamma_factor","complete_fits","instability","mean_union_edges","running_max","acceptable"
+2.5,0.5,10,0.00546892655367232,11,0.00546892655367232,TRUE
+2.5,0.4,10,0.0326553672316384,67.2,0.0326553672316384,TRUE
+2.5,0.3,10,0.132497175141243,309.6,0.132497175141243,FALSE
